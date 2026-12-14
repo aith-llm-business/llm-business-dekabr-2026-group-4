@@ -1,0 +1,28 @@
+{
+  "id": "control-001",
+  "note": "Контрольный синтетический кейс (все данные вымышлены). Аналог «100 000 ₽ для Vector Group» из семинара: эталон для test_mvp.py.",
+  "messages": [
+    {"role": "client", "text": "Здравствуйте! Хочу взять в кредит Kia Rio 2022 года, стоит 1,5 млн."},
+    {"role": "manager", "text": "Добрый день! Подскажите ваши данные для анкеты."},
+    {"role": "client", "text": "Иванов Пётр Сергеевич, родился 14.03.1990. Телефон 8 (900) 123-45-67, почта petr.test@example.com"},
+    {"role": "client", "text": "Паспорт 4510 123456. Работаю в ООО Ромашка, стаж 36 мес, зарплата 120 тыс"},
+    {"role": "client", "text": "Первоначальный взнос 300 тыс, хочу на 60 мес"},
+    {"role": "client", "text": "ой, взнос не 300, а взнос 400 тыс"}
+  ],
+  "expected": {
+    "full_name": "Иванов Пётр Сергеевич",
+    "birth_date": "1990-03-14",
+    "phone": "+79001234567",
+    "email": "petr.test@example.com",
+    "passport": "4510 123456",
+    "employer": "ООО Ромашка",
+    "employment_months": 36,
+    "monthly_income": 120000,
+    "car_make": "Kia",
+    "car_model": "Rio",
+    "car_year": 2022,
+    "car_price": 1500000,
+    "down_payment": 400000,
+    "loan_term_months": 60
+  }
+}
