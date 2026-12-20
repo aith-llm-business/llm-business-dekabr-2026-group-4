@@ -1,0 +1,100 @@
+{"case_id":"VALIDATION-001","user_message":"Здравствуйте, хочу взять кредит на покупку машины."}
+{"case_id":"VALIDATION-002","user_message":"Нужен автокредит на новый автомобиль."}
+{"case_id":"VALIDATION-003","user_message":"Подскажите, как оформить кредит на б/у машину?"}
+{"case_id":"VALIDATION-004","user_message":"Хочу купить авто в кредит, нужна сумма 7300 долларов."}
+{"case_id":"VALIDATION-005","user_message":"На покупку машины нужен кредит на 12 месяцев."}
+{"case_id":"VALIDATION-006","user_message":"Нужен кредит на новую машину: 12000 USD, срок 12 месяцев, взнос 7500."}
+{"case_id":"VALIDATION-007","user_message":"Меня зовут Ethan Patel, хочу оформить автокредит на подержанный автомобиль."}
+{"case_id":"VALIDATION-008","user_message":"Добрый день! хачу авто кридит на новую тачку."}
+{"case_id":"VALIDATION-009","user_message":"Машину присмотрел, денег не хватает, хочу взять её в кредит."}
+{"case_id":"VALIDATION-010","user_message":"I need a loan to purchase a used car for USD 12000."}
+{"case_id":"VALIDATION-011","user_message":"Рефинансирование не нужно, просто покупаю новую машину в кредит."}
+{"case_id":"VALIDATION-012","user_message":"Сначала хотел лизинг, но передумал: беру обычный автокредит."}
+{"case_id":"VALIDATION-013","user_message":"Хочу кредит на покупку машины, которую саму оформят в залог."}
+{"case_id":"VALIDATION-014","user_message":"Покупаю подержанную машину, кредит 12000 долларов, срок 12 мес."}
+{"case_id":"VALIDATION-015","user_message":"Автокредит на покупку авто нужен, пока не знаю новое или б/у."}
+{"case_id":"VALIDATION-016","user_message":"Хочу купить машину в кредит, первый взнос 9800 долларов уже есть."}
+{"case_id":"VALIDATION-017","user_message":"Нужен автокредит на 5 лет для новой машины."}
+{"case_id":"VALIDATION-018","user_message":"Хочу автокредит на минус 1000 долларов. Уточните, что заполнить."}
+{"case_id":"VALIDATION-019","user_message":"Я Ethan Patel, работаю в Secure Finances. Хочу кредит на покупку авто."}
+{"case_id":"VALIDATION-020","user_message":"Автокредит на б/у. Сначала думал на год, нет, на 2 года."}
+{"case_id":"VALIDATION-021","user_message":"Хочу рефинансировать действующий автокредит."}
+{"case_id":"VALIDATION-022","user_message":"У меня уже есть кредит на машину, хочу переоформить его в другом банке."}
+{"case_id":"VALIDATION-023","user_message":"Плачу за авто, хочу перекредитоваться, чтобы изменить условия."}
+{"case_id":"VALIDATION-024","user_message":"Нужна заявка на рефинансирование автокредита на 7300 долларов."}
+{"case_id":"VALIDATION-025","user_message":"Перекредитуйте мой автокредит на 12 месяцев."}
+{"case_id":"VALIDATION-026","user_message":"Рефинансировать автокредит на 12000 USD, на 12 месяцев, я Ava Chen."}
+{"case_id":"VALIDATION-027","user_message":"Я Ethan Patel, хочу заменить старый кредит на машину новым."}
+{"case_id":"VALIDATION-028","user_message":"Надо рефенансировать авто кредит, который уже выплачиваю."}
+{"case_id":"VALIDATION-029","user_message":"I want to refinance my existing auto loan, for 8000 USD."}
+{"case_id":"VALIDATION-030","user_message":"Новую машину не покупаю. Нужен рефинанс моего действующего автокредита."}
+{"case_id":"VALIDATION-031","user_message":"Хотел сначала взять ещё один кредит, но решил рефинансировать текущий автокредит."}
+{"case_id":"VALIDATION-032","user_message":"По автокредиту остаток 7300 долларов. Хочу его рефинансировать, сумму новой заявки ещё не выбрал."}
+{"case_id":"VALIDATION-033","user_message":"Нужен рефинанс автокредита; 8000 долларов, срок 12 мес."}
+{"case_id":"VALIDATION-034","user_message":"Мой Subaru Outback 2020 уже в кредите, хочу заменить именно этот кредит."}
+{"case_id":"VALIDATION-035","user_message":"Рефинансируем автокредит вместе с супругом."}
+{"case_id":"VALIDATION-036","user_message":"Рефинансировать автокредит на 0 долларов хочу."}
+{"case_id":"VALIDATION-037","user_message":"Хочу рефинансировать авто, новый кредит на 0 месяцев."}
+{"case_id":"VALIDATION-038","user_message":"Меня зовут Ava Chen, дата рождения 19.09.1992, рефинансировать надо автокредит."}
+{"case_id":"VALIDATION-039","user_message":"Рефинанс действующего автокредита: не 3 года, а 2 года."}
+{"case_id":"VALIDATION-040","user_message":"Привет! Из Willowdale, работаю в Transit Logistics, хочу рефинансировать существующий кредит на машину."}
+{"case_id":"VALIDATION-041","user_message":"Хочу машину в лизинг, не обычный кредит."}
+{"case_id":"VALIDATION-042","user_message":"Подайте заявку на автомобильный лизинг."}
+{"case_id":"VALIDATION-043","user_message":"Я Ethan Patel, хочу оформить автомобиль в лизинг."}
+{"case_id":"VALIDATION-044","user_message":"Хочу лизинг авто. Mia Nguyen, родился(лась) 30.05.2000, оформляю самостоятельно."}
+{"case_id":"VALIDATION-045","user_message":"Нужен лизинг машины совместно с супругом."}
+{"case_id":"VALIDATION-046","user_message":"Хочу оформить лизинг автомобиля, основным водителем буду я."}
+{"case_id":"VALIDATION-047","user_message":"Нужен автомобиль в лизинг, я не буду основным водителем."}
+{"case_id":"VALIDATION-048","user_message":"Можно машыну в лизенг оформить?"}
+{"case_id":"VALIDATION-049","user_message":"I want to lease a car. My name is Lucas Reynolds."}
+{"case_id":"VALIDATION-050","user_message":"Автокредит не предлагайте, интересует именно лизинг."}
+{"case_id":"VALIDATION-051","user_message":"Передумал насчёт рефинансирования, хочу новую машину в лизинг."}
+{"case_id":"VALIDATION-052","user_message":"Хочу лизинг на автомобиль, рассматриваю бюджет 7300 USD."}
+{"case_id":"VALIDATION-053","user_message":"Лизинг интересует, только пока не решил, буду сам или совместно оформлять."}
+{"case_id":"VALIDATION-054","user_message":"Лизинг на меня одного, Ava Chen, день рождения 19.09.1992. Основной водитель — я."}
+{"case_id":"VALIDATION-055","user_message":"Меня зовут Ethan Patel, дата рождения 23.12.1988. Хочу лизинг."}
+{"case_id":"VALIDATION-056","user_message":"Не хочу покупать авто сразу, хочу именно лизинговую сделку."}
+{"case_id":"VALIDATION-057","user_message":"Лизинг сначала думали оформлять вдвоём, но теперь только на меня."}
+{"case_id":"VALIDATION-058","user_message":"Хочу лизинг машины; работаю в Crest Marketing, мы из Fairview."}
+{"case_id":"VALIDATION-059","user_message":"Можно подать заявку именно на автомобильный лизинг через чат?"}
+{"case_id":"VALIDATION-060","user_message":"Мне нужен car lease, не кредит на покупку."}
+{"case_id":"VALIDATION-061","user_message":"Нужен кредит под залог автомобиля, который у меня уже есть."}
+{"case_id":"VALIDATION-062","user_message":"Хочу получить деньги, оставив в залоге свою машину."}
+{"case_id":"VALIDATION-063","user_message":"Под залог своего Volkswagen Golf 2021 хочу получить кредит."}
+{"case_id":"VALIDATION-064","user_message":"Хочу взять 7300 долларов под залог уже имеющейся машины."}
+{"case_id":"VALIDATION-065","user_message":"Нужен кредит под залог моей машины на 24 месяцев."}
+{"case_id":"VALIDATION-066","user_message":"Под залог своего Subaru Outback 2020 хочу кредит 12000 USD на 36 месяцев."}
+{"case_id":"VALIDATION-067","user_message":"Я Ethan Patel, подаю заявку на кредит под залог своего автомобиля."}
+{"case_id":"VALIDATION-068","user_message":"нужен займ под залог своей машыны, она уже у меня"}
+{"case_id":"VALIDATION-069","user_message":"I want a loan secured by the car I already own."}
+{"case_id":"VALIDATION-070","user_message":"Машину не покупаю, хочу деньги под залог существующей."}
+{"case_id":"VALIDATION-071","user_message":"Думал рефинансировать, но старый кредит уже закрыт, нужен новый кредит под залог своей машины."}
+{"case_id":"VALIDATION-072","user_message":"Хочу купить другое авто, но кредит получить именно под залог машины, которой уже владею."}
+{"case_id":"VALIDATION-073","user_message":"Хочу кредит под залог своего Hyundai Elantra, год пока не помню."}
+{"case_id":"VALIDATION-074","user_message":"Нужен кредит под залог своего автомобиля, оформляем вдвоём."}
+{"case_id":"VALIDATION-075","user_message":"Ethan Patel, мой Volkswagen Golf 2021 хочу заложить под кредит на 48 мес."}
+{"case_id":"VALIDATION-076","user_message":"Кредит под залог своей машины на -500 долларов."}
+{"case_id":"VALIDATION-077","user_message":"Кредит под залог машины, которая уже моя, на 0 месяцев."}
+{"case_id":"VALIDATION-078","user_message":"Под залог своей машины, нет, не 5000, хочу 12000 USD."}
+{"case_id":"VALIDATION-079","user_message":"Хочу заложить свой автомобиль и получить кредит, но сумму и срок пока не знаю."}
+{"case_id":"VALIDATION-080","user_message":"Работаю в Transit Logistics. Нужен новый кредит под залог своего автомобиля."}
+{"case_id":"VALIDATION-081","user_message":"Хочу какой-нибудь кредит на машину, но не решил, покупка это, рефинанс или лизинг."}
+{"case_id":"VALIDATION-082","user_message":"Хочу кредит под залог машины."}
+{"case_id":"VALIDATION-083","user_message":"Хочу поменять условия кредита, не помню какой именно."}
+{"case_id":"VALIDATION-084","user_message":"Подберите мне кредит, связанный с автомобилем."}
+{"case_id":"VALIDATION-085","user_message":"Хочу одновременно рефинансировать старый автокредит и оформить лизинг."}
+{"case_id":"VALIDATION-086","user_message":"Можно оформить финансирование автомобиля? Не знаю продукт."}
+{"case_id":"VALIDATION-087","user_message":"Деньги под автомобиль хочу, собственность пока не уточнял."}
+{"case_id":"VALIDATION-088","user_message":"Кредит или лизинг машины, ещё не определился."}
+{"case_id":"VALIDATION-089","user_message":"Есть автомобиль, хочу взять какой-то кредит."}
+{"case_id":"VALIDATION-090","user_message":"Хочу рефинансирование, не сказал ещё какой кредит."}
+{"case_id":"VALIDATION-091","user_message":"Нужны деньги под залог своей машины и кредит на покупку второй; хочу обе заявки."}
+{"case_id":"VALIDATION-092","user_message":"Я Mia Nguyen, интересуюсь кредитом, не знаю с чего начать."}
+{"case_id":"VALIDATION-093","user_message":"Под залог автомобиля кредит, но пока не уточню, купленного или своего."}
+{"case_id":"VALIDATION-094","user_message":"Машина в финансирование, пока не выбрал лизинг или кредит."}
+{"case_id":"VALIDATION-095","user_message":"Хочу ипотечный кредит на квартиру."}
+{"case_id":"VALIDATION-096","user_message":"Нужен потребительский кредит без залога на ремонт."}
+{"case_id":"VALIDATION-097","user_message":"Нужно рефинансировать кредитные карты, машины нет."}
+{"case_id":"VALIDATION-098","user_message":"Хочу кредит под залог квартиры, не автомобиля."}
+{"case_id":"VALIDATION-099","user_message":"Нужен кредит на образование."}
+{"case_id":"VALIDATION-100","user_message":"Хочу оформить лизинг промышленного станка, не авто."}
