@@ -1,0 +1,16 @@
+{
+  "type": "function",
+  "function": {
+    "name": "get_form_schema",
+    "description": "Получить полную схему одной заявки учебного банка по form_id. Возвращает исходные аннотированные поля и упорядоченные starter_groups для первого запроса данных.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "form_id": {"type": "string", "enum": ["al_7", "al_3", "al_9", "al_5"]}
+      },
+      "required": ["form_id"],
+      "additionalProperties": false
+    },
+    "strict": true
+  }
+}

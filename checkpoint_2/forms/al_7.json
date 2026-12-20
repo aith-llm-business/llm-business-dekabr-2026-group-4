@@ -1,0 +1,1096 @@
+{
+  "form_id": "al_7",
+  "source_document_id": "al_7_0",
+  "product": "Автокредит на покупку автомобиля",
+  "intent": "auto_loan",
+  "routing_description": "Приобретение нового или подержанного автомобиля в кредит; залог приобретаемой машины не выделяет заявку в al_5",
+  "source_url": "https://github.com/mtoles/FormGym/blob/main/annotations/al_7_0.json",
+  "image_path": "forms/al_7_0.png",
+  "image_width": 1224,
+  "image_height": 1584,
+  "annotation_count": 49,
+  "fields": [
+    {
+      "field_id": "c672643e-db88-462c-a3e2-1d522a418e49",
+      "position": 1,
+      "source_name": "FirstName",
+      "label": "FirstName",
+      "bbox_px": {
+        "h": 32.0255,
+        "w": 254.2023,
+        "x": 226.18,
+        "y": 202.1609
+      },
+      "bbox_normalized": {
+        "h": 0.0202181,
+        "w": 0.2076816,
+        "x": 0.1847876,
+        "y": 0.1276268
+      },
+      "sensitive": false,
+      "note": null
+    },
+    {
+      "field_id": "5dc61d6a-f12a-4fe1-8b57-a42b5ba83ee1",
+      "position": 2,
+      "source_name": "MiddleName",
+      "label": "MiddleName",
+      "bbox_px": {
+        "h": 34.0271,
+        "w": 332.2645,
+        "x": 480.3824,
+        "y": 200.1593
+      },
+      "bbox_normalized": {
+        "h": 0.0214818,
+        "w": 0.2714579,
+        "x": 0.3924693,
+        "y": 0.1263632
+      },
+      "sensitive": false,
+      "note": null
+    },
+    {
+      "field_id": "194ebf75-a372-4f09-bf37-7f801e33a7a7",
+      "position": 3,
+      "source_name": "LastName",
+      "label": "LastName",
+      "bbox_px": {
+        "h": 38.0303,
+        "w": 276.2199,
+        "x": 811.646,
+        "y": 198.1577
+      },
+      "bbox_normalized": {
+        "h": 0.024009,
+        "w": 0.2256699,
+        "x": 0.6631095,
+        "y": 0.1250996
+      },
+      "sensitive": false,
+      "note": null
+    },
+    {
+      "field_id": "eaf7a843-82a1-4223-86f9-ab0431b0a6f8",
+      "position": 4,
+      "source_name": "HouseNumberAndStreetAddress",
+      "label": "Street",
+      "bbox_px": {
+        "h": 30.0239,
+        "w": 322.2565,
+        "x": 228.1816,
+        "y": 256.2039
+      },
+      "bbox_normalized": {
+        "h": 0.0189545,
+        "w": 0.2632815,
+        "x": 0.1864229,
+        "y": 0.1617449
+      },
+      "sensitive": false,
+      "note": "Label adjusted by visual inspection; original annotation retained."
+    },
+    {
+      "field_id": "17d32a5e-3888-4233-ba3a-e93a73fc441e",
+      "position": 5,
+      "source_name": "HouseNumberAndStreetAddress",
+      "label": "City",
+      "bbox_px": {
+        "h": 25.0199,
+        "w": 196.1561,
+        "x": 708.564,
+        "y": 259.2063
+      },
+      "bbox_normalized": {
+        "h": 0.0157954,
+        "w": 0.1602583,
+        "x": 0.5788922,
+        "y": 0.1636403
+      },
+      "sensitive": false,
+      "note": "Label adjusted by visual inspection; original annotation retained."
+    },
+    {
+      "field_id": "c820c8b2-520e-4877-8c40-58c484275967",
+      "position": 6,
+      "source_name": "City",
+      "label": "State and ZIP",
+      "bbox_px": {
+        "h": 25.0199,
+        "w": 186.1482,
+        "x": 904.7201,
+        "y": 259.2063
+      },
+      "bbox_normalized": {
+        "h": 0.0157954,
+        "w": 0.1520819,
+        "x": 0.7391504,
+        "y": 0.1636403
+      },
+      "sensitive": false,
+      "note": "Label adjusted by visual inspection; original annotation retained."
+    },
+    {
+      "field_id": "2e2acea1-3758-461f-bb89-0f50d79711c1",
+      "position": 7,
+      "source_name": "HomePhoneNumber",
+      "label": "Evening phone",
+      "bbox_px": {
+        "h": 26.4811,
+        "w": 284.4264,
+        "x": 513.9291,
+        "y": 308.9459
+      },
+      "bbox_normalized": {
+        "h": 0.0167179,
+        "w": 0.2323745,
+        "x": 0.4198767,
+        "y": 0.1950416
+      },
+      "sensitive": false,
+      "note": "Label adjusted by visual inspection; original annotation retained."
+    },
+    {
+      "field_id": "bed5598d-8a71-4418-8c0c-eb610cd434e2",
+      "position": 8,
+      "source_name": "EmployerWorkPhone",
+      "label": "Daytime phone",
+      "bbox_px": {
+        "h": 26.4811,
+        "w": 241.272,
+        "x": 229.5027,
+        "y": 308.9459
+      },
+      "bbox_normalized": {
+        "h": 0.0167179,
+        "w": 0.1971176,
+        "x": 0.1875022,
+        "y": 0.1950416
+      },
+      "sensitive": false,
+      "note": "Label adjusted by visual inspection; original annotation retained."
+    },
+    {
+      "field_id": "b55fbbd8-0ca0-4858-98a1-f1601ab04646",
+      "position": 9,
+      "source_name": "CellPhoneNumber",
+      "label": "CellPhoneNumber",
+      "bbox_px": {
+        "h": 30.4042,
+        "w": 253.0414,
+        "x": 834.6443,
+        "y": 305.0228
+      },
+      "bbox_normalized": {
+        "h": 0.0191946,
+        "w": 0.2067332,
+        "x": 0.6818989,
+        "y": 0.1925649
+      },
+      "sensitive": false,
+      "note": null
+    },
+    {
+      "field_id": "8616f1fa-a649-4693-8b61-c77a48a2ae4d",
+      "position": 10,
+      "source_name": "FullBirthDate",
+      "label": "FullBirthDate",
+      "bbox_px": {
+        "h": 25.5003,
+        "w": 154.9633,
+        "x": 228.5219,
+        "y": 371.7159
+      },
+      "bbox_normalized": {
+        "h": 0.0160987,
+        "w": 0.126604,
+        "x": 0.1867009,
+        "y": 0.2346691
+      },
+      "sensitive": false,
+      "note": null
+    },
+    {
+      "field_id": "55a8d6a6-1a0e-4436-8425-adb9289a3ff0",
+      "position": 11,
+      "source_name": "SocialSecurityNumber",
+      "label": "SocialSecurityNumber",
+      "bbox_px": {
+        "h": 29.4234,
+        "w": 177.5213,
+        "x": 547.2756,
+        "y": 367.7927
+      },
+      "bbox_normalized": {
+        "h": 0.0185754,
+        "w": 0.1450337,
+        "x": 0.4471206,
+        "y": 0.2321924
+      },
+      "sensitive": true,
+      "note": null
+    },
+    {
+      "field_id": "2960b455-8d01-442e-929e-2396f536a0af",
+      "position": 12,
+      "source_name": "EmailAddress",
+      "label": "EmailAddress",
+      "bbox_px": {
+        "h": 35.3081,
+        "w": 300.1189,
+        "x": 788.5477,
+        "y": 363.8696
+      },
+      "bbox_normalized": {
+        "h": 0.0222905,
+        "w": 0.2451952,
+        "x": 0.6442383,
+        "y": 0.2297157
+      },
+      "sensitive": false,
+      "note": null
+    },
+    {
+      "field_id": "82e28a9f-3842-4004-874f-f33ad20d9a67",
+      "position": 13,
+      "source_name": "EmployerName",
+      "label": "EmployerName",
+      "bbox_px": {
+        "h": 28.4426,
+        "w": 330.5231,
+        "x": 190.2714,
+        "y": 407.024
+      },
+      "bbox_normalized": {
+        "h": 0.0179562,
+        "w": 0.2700352,
+        "x": 0.1554505,
+        "y": 0.2569596
+      },
+      "sensitive": false,
+      "note": null
+    },
+    {
+      "field_id": "42db10be-b6c4-47a2-8295-8a8e006d8e3c",
+      "position": 14,
+      "source_name": "EmployerPosition",
+      "label": "EmployerPosition",
+      "bbox_px": {
+        "h": 30.4042,
+        "w": 236.3681,
+        "x": 574.7375,
+        "y": 404.0816
+      },
+      "bbox_normalized": {
+        "h": 0.0191946,
+        "w": 0.1931112,
+        "x": 0.4695568,
+        "y": 0.255102
+      },
+      "sensitive": false,
+      "note": null
+    },
+    {
+      "field_id": "3c90b3c7-1562-48e5-a035-991e3eee7068",
+      "position": 15,
+      "source_name": "EmployerWorkPhone",
+      "label": "Employer phone",
+      "bbox_px": {
+        "h": 28.4426,
+        "w": 201.06,
+        "x": 886.6257,
+        "y": 406.0432
+      },
+      "bbox_normalized": {
+        "h": 0.0179562,
+        "w": 0.1642647,
+        "x": 0.7243674,
+        "y": 0.2563404
+      },
+      "sensitive": false,
+      "note": "Label adjusted by visual inspection; original annotation retained."
+    },
+    {
+      "field_id": "18ef26be-2c21-4b92-a95b-129dced7f4b9",
+      "position": 16,
+      "source_name": "EmployerLengthYearsAndMonths",
+      "label": "EmployerLengthYearsAndMonths",
+      "bbox_px": {
+        "h": 28.4426,
+        "w": 102.982,
+        "x": 288.3495,
+        "y": 443.3129
+      },
+      "bbox_normalized": {
+        "h": 0.0179562,
+        "w": 0.0841356,
+        "x": 0.2355797,
+        "y": 0.2798693
+      },
+      "sensitive": false,
+      "note": null
+    },
+    {
+      "field_id": "dd14f848-f052-4cfe-b8c5-fe0ad55e6b98",
+      "position": 17,
+      "source_name": "HourlyWage",
+      "label": "HourlyWage",
+      "bbox_px": {
+        "h": 29.4234,
+        "w": 86.3087,
+        "x": 593.3723,
+        "y": 441.3513
+      },
+      "bbox_normalized": {
+        "h": 0.0185754,
+        "w": 0.0705136,
+        "x": 0.4847813,
+        "y": 0.2786309
+      },
+      "sensitive": false,
+      "note": null
+    },
+    {
+      "field_id": "accfd3e4-31ec-49b3-911f-e45a7449d88e",
+      "position": 18,
+      "source_name": "GrossMonthlyIncome",
+      "label": "GrossMonthlyIncome",
+      "bbox_px": {
+        "h": 31.385,
+        "w": 184.3868,
+        "x": 900.3566,
+        "y": 440.3705
+      },
+      "bbox_normalized": {
+        "h": 0.0198138,
+        "w": 0.1506428,
+        "x": 0.7355855,
+        "y": 0.2780117
+      },
+      "sensitive": false,
+      "note": null
+    },
+    {
+      "field_id": "9507cfd8-ead3-4f20-bec7-17a3f171bfa7",
+      "position": 19,
+      "source_name": "ResidenceStatus_Buying",
+      "label": "Own home",
+      "bbox_px": {
+        "h": 28.4426,
+        "w": 34.3273,
+        "x": 317.7729,
+        "y": 479.6017
+      },
+      "bbox_normalized": {
+        "h": 0.0179562,
+        "w": 0.0280452,
+        "x": 0.2596184,
+        "y": 0.3027789
+      },
+      "sensitive": false,
+      "note": "Label adjusted by visual inspection; original annotation retained."
+    },
+    {
+      "field_id": "f6050c8c-b98e-46d4-92e2-f224aab0be2c",
+      "position": 20,
+      "source_name": "ResidenceStatus_Renting",
+      "label": "ResidenceStatus_Renting",
+      "bbox_px": {
+        "h": 26.4811,
+        "w": 36.2889,
+        "x": 402.1201,
+        "y": 481.5633
+      },
+      "bbox_normalized": {
+        "h": 0.0167179,
+        "w": 0.0296478,
+        "x": 0.3285295,
+        "y": 0.3040172
+      },
+      "sensitive": false,
+      "note": null
+    },
+    {
+      "field_id": "b5c438d1-192c-4978-a86f-82ee6cfed408",
+      "position": 21,
+      "source_name": "MonthlyMortgageOrRent",
+      "label": "MonthlyMortgageOrRent",
+      "bbox_px": {
+        "h": 30.4042,
+        "w": 93.1742,
+        "x": 609.0648,
+        "y": 477.6402
+      },
+      "bbox_normalized": {
+        "h": 0.0191946,
+        "w": 0.0761227,
+        "x": 0.497602,
+        "y": 0.3015405
+      },
+      "sensitive": false,
+      "note": null
+    },
+    {
+      "field_id": "e8d35e80-ce56-4171-9791-1501e3cce7e8",
+      "position": 22,
+      "source_name": "TotalMonthlyExpenses",
+      "label": "TotalMonthlyExpenses",
+      "bbox_px": {
+        "h": 28.4426,
+        "w": 157.9057,
+        "x": 930.7608,
+        "y": 479.6017
+      },
+      "bbox_normalized": {
+        "h": 0.0179562,
+        "w": 0.1290079,
+        "x": 0.7604255,
+        "y": 0.3027789
+      },
+      "sensitive": false,
+      "note": null
+    },
+    {
+      "field_id": "e9463914-35c6-45a8-b565-56c043b280cd",
+      "position": 23,
+      "source_name": "VehicleLoanCondition_Used",
+      "label": "VehicleLoanCondition_Used",
+      "bbox_px": {
+        "h": 25.5003,
+        "w": 53.9429,
+        "x": 288.3495,
+        "y": 517.8522
+      },
+      "bbox_normalized": {
+        "h": 0.0160987,
+        "w": 0.044071,
+        "x": 0.2355797,
+        "y": 0.3269269
+      },
+      "sensitive": false,
+      "note": null
+    },
+    {
+      "field_id": "012d5cbe-b05d-4ed1-b025-b4d7031e3f4d",
+      "position": 24,
+      "source_name": "VehicleLoanCondition_New",
+      "label": "VehicleLoanCondition_New",
+      "bbox_px": {
+        "h": 28.4426,
+        "w": 57.8661,
+        "x": 426.6396,
+        "y": 515.8906
+      },
+      "bbox_normalized": {
+        "h": 0.0179562,
+        "w": 0.0472762,
+        "x": 0.3485618,
+        "y": 0.3256885
+      },
+      "sensitive": false,
+      "note": null
+    },
+    {
+      "field_id": "13c7d57d-6483-4f53-af7f-89d6398d62b8",
+      "position": 25,
+      "source_name": "AutoAmountRequested",
+      "label": "AutoAmountRequested",
+      "bbox_px": {
+        "h": 33.3465,
+        "w": 165.7519,
+        "x": 648.296,
+        "y": 511.9675
+      },
+      "bbox_normalized": {
+        "h": 0.0210521,
+        "w": 0.1354182,
+        "x": 0.5296536,
+        "y": 0.3232118
+      },
+      "sensitive": false,
+      "note": null
+    },
+    {
+      "field_id": "369f5624-a6a8-40c0-96e0-31bceffdb025",
+      "position": 26,
+      "source_name": "Term_1year",
+      "label": "Term_1year",
+      "bbox_px": {
+        "h": 26.4811,
+        "w": 22.558,
+        "x": 888.5873,
+        "y": 517.8522
+      },
+      "bbox_normalized": {
+        "h": 0.0167179,
+        "w": 0.0184297,
+        "x": 0.72597,
+        "y": 0.3269269
+      },
+      "sensitive": false,
+      "note": null
+    },
+    {
+      "field_id": "f8151d61-d36f-47bc-88e5-5c8a6891a3c0",
+      "position": 27,
+      "source_name": "Term_2years",
+      "label": "Term_2years",
+      "bbox_px": {
+        "h": 26.4811,
+        "w": 20.5964,
+        "x": 917.0299,
+        "y": 517.8522
+      },
+      "bbox_normalized": {
+        "h": 0.0167179,
+        "w": 0.0168271,
+        "x": 0.7492074,
+        "y": 0.3269269
+      },
+      "sensitive": false,
+      "note": null
+    },
+    {
+      "field_id": "d5399875-e50c-46b7-b2a3-e1bb75aa8b53",
+      "position": 28,
+      "source_name": "Term_3years",
+      "label": "Term_3years",
+      "bbox_px": {
+        "h": 26.4811,
+        "w": 21.5772,
+        "x": 946.4533,
+        "y": 516.8714
+      },
+      "bbox_normalized": {
+        "h": 0.0167179,
+        "w": 0.0176284,
+        "x": 0.7732462,
+        "y": 0.3263077
+      },
+      "sensitive": false,
+      "note": null
+    },
+    {
+      "field_id": "ebe1b797-6f33-4cb6-8008-b745096d5263",
+      "position": 29,
+      "source_name": "VehicleDownPayment",
+      "label": "VehicleDownPayment",
+      "bbox_px": {
+        "h": 33.3465,
+        "w": 220.6756,
+        "x": 331.5039,
+        "y": 549.2372
+      },
+      "bbox_normalized": {
+        "h": 0.0210521,
+        "w": 0.1802905,
+        "x": 0.2708365,
+        "y": 0.3467407
+      },
+      "sensitive": false,
+      "note": null
+    },
+    {
+      "field_id": "290fc96c-c56e-4fd2-ac0f-8cf6cf03bf46",
+      "position": 30,
+      "source_name": "ApplyingWithJointCredit",
+      "label": "Co-signer available: yes",
+      "bbox_px": {
+        "h": 30.4042,
+        "w": 58.8468,
+        "x": 923.8954,
+        "y": 550.218
+      },
+      "bbox_normalized": {
+        "h": 0.0191946,
+        "w": 0.0480775,
+        "x": 0.7548165,
+        "y": 0.3473598
+      },
+      "sensitive": false,
+      "note": "Label adjusted by visual inspection; original annotation retained."
+    },
+    {
+      "field_id": "c38b6a94-c94d-4d35-b5b1-b16a901a1d55",
+      "position": 31,
+      "source_name": "ApplyingWithJointCredit_No",
+      "label": "Co-signer available: no",
+      "bbox_px": {
+        "h": 33.3465,
+        "w": 55.9045,
+        "x": 1018.0503,
+        "y": 548.2564
+      },
+      "bbox_normalized": {
+        "h": 0.0210521,
+        "w": 0.0456736,
+        "x": 0.8317404,
+        "y": 0.3461215
+      },
+      "sensitive": false,
+      "note": "Label adjusted by visual inspection; original annotation retained."
+    },
+    {
+      "field_id": "82f1a0dc-1d1a-46af-af56-62f9d155b50a",
+      "position": 32,
+      "source_name": "BankruptcyStatus_yes",
+      "label": "BankruptcyStatus_yes",
+      "bbox_px": {
+        "h": 32.3658,
+        "w": 49.039,
+        "x": 546.2948,
+        "y": 587.4876
+      },
+      "bbox_normalized": {
+        "h": 0.020433,
+        "w": 0.0400645,
+        "x": 0.4463193,
+        "y": 0.3708886
+      },
+      "sensitive": false,
+      "note": null
+    },
+    {
+      "field_id": "b9ad16c5-c784-4986-8cd3-9728beeb57fa",
+      "position": 33,
+      "source_name": "BankruptcyStatus_no",
+      "label": "BankruptcyStatus_no",
+      "bbox_px": {
+        "h": 34.3273,
+        "w": 56.8853,
+        "x": 628.6804,
+        "y": 583.5645
+      },
+      "bbox_normalized": {
+        "h": 0.0216713,
+        "w": 0.0464749,
+        "x": 0.5136278,
+        "y": 0.3684119
+      },
+      "sensitive": false,
+      "note": null
+    },
+    {
+      "field_id": "b23f2bdc-064f-4d73-806f-050569b03ca0",
+      "position": 34,
+      "source_name": "MarriageStatus_Single",
+      "label": "MarriageStatus_Single",
+      "bbox_px": {
+        "h": 35.3081,
+        "w": 30.4042,
+        "x": 209.8871,
+        "y": 647.3152
+      },
+      "bbox_normalized": {
+        "h": 0.0222905,
+        "w": 0.02484,
+        "x": 0.1714764,
+        "y": 0.4086586
+      },
+      "sensitive": false,
+      "note": null
+    },
+    {
+      "field_id": "20d3a8c1-6201-4886-8ce4-9fbdf9a3c4b2",
+      "position": 35,
+      "source_name": "MarriageStatus_Married",
+      "label": "MarriageStatus_Married",
+      "bbox_px": {
+        "h": 36.2889,
+        "w": 33.3465,
+        "x": 312.869,
+        "y": 647.3152
+      },
+      "bbox_normalized": {
+        "h": 0.0229097,
+        "w": 0.0272439,
+        "x": 0.2556119,
+        "y": 0.4086586
+      },
+      "sensitive": false,
+      "note": null
+    },
+    {
+      "field_id": "f04591c4-64df-4bd3-8356-8aa6e4b9dd5b",
+      "position": 36,
+      "source_name": "MarriageStatus_Separated",
+      "label": "MarriageStatus_Separated",
+      "bbox_px": {
+        "h": 37.2697,
+        "w": 31.385,
+        "x": 432.5243,
+        "y": 645.3537
+      },
+      "bbox_normalized": {
+        "h": 0.0235289,
+        "w": 0.0256413,
+        "x": 0.3533695,
+        "y": 0.4074203
+      },
+      "sensitive": false,
+      "note": null
+    },
+    {
+      "field_id": "529cbe55-49b7-4146-85d9-5121dbc56987",
+      "position": 37,
+      "source_name": "MarriageStatus_Divorced",
+      "label": "MarriageStatus_Divorced",
+      "bbox_px": {
+        "h": 38.2504,
+        "w": 30.4042,
+        "x": 547.2756,
+        "y": 645.3537
+      },
+      "bbox_normalized": {
+        "h": 0.024148,
+        "w": 0.02484,
+        "x": 0.4471206,
+        "y": 0.4074203
+      },
+      "sensitive": false,
+      "note": null
+    },
+    {
+      "field_id": "415dfdf1-aa38-4ab8-aa67-e0b872b07fc4",
+      "position": 38,
+      "source_name": "PermissionForElectronicTransfer_yes",
+      "label": "PermissionForElectronicTransfer_yes",
+      "bbox_px": {
+        "h": 36.2889,
+        "w": 28.4426,
+        "x": 1001.3771,
+        "y": 647.3152
+      },
+      "bbox_normalized": {
+        "h": 0.0229097,
+        "w": 0.0232374,
+        "x": 0.8181185,
+        "y": 0.4086586
+      },
+      "sensitive": false,
+      "note": null
+    },
+    {
+      "field_id": "8b43a5d6-514d-4731-9f56-d05463b64699",
+      "position": 39,
+      "source_name": "PermissionForElectronicTransfer_no",
+      "label": "PermissionForElectronicTransfer_no",
+      "bbox_px": {
+        "h": 37.2697,
+        "w": 29.4234,
+        "x": 1060.2239,
+        "y": 646.3345
+      },
+      "bbox_normalized": {
+        "h": 0.0235289,
+        "w": 0.0240387,
+        "x": 0.866196,
+        "y": 0.4080395
+      },
+      "sensitive": false,
+      "note": null
+    },
+    {
+      "field_id": "cbc4a623-7615-4f27-b014-7dcc13e515d0",
+      "position": 40,
+      "source_name": "EmergencyContactName",
+      "label": "EmergencyContactName",
+      "bbox_px": {
+        "h": 32.3658,
+        "w": 316.7922,
+        "x": 291.2919,
+        "y": 718.9122
+      },
+      "bbox_normalized": {
+        "h": 0.020433,
+        "w": 0.2588172,
+        "x": 0.2379836,
+        "y": 0.4538587
+      },
+      "sensitive": false,
+      "note": null
+    },
+    {
+      "field_id": "a7f3949c-4e4c-470f-9e19-1f060bdc4b8d",
+      "position": 41,
+      "source_name": "EmergencyContact2Name",
+      "label": "EmergencyContact2Name",
+      "bbox_px": {
+        "h": 27.4619,
+        "w": 318.7537,
+        "x": 291.2919,
+        "y": 751.278
+      },
+      "bbox_normalized": {
+        "h": 0.0173371,
+        "w": 0.2604197,
+        "x": 0.2379836,
+        "y": 0.4742917
+      },
+      "sensitive": false,
+      "note": null
+    },
+    {
+      "field_id": "63523223-8ef7-419b-b329-97a6402fa657",
+      "position": 42,
+      "source_name": "EmergencyContactPhone",
+      "label": "EmergencyContactPhone",
+      "bbox_px": {
+        "h": 33.3465,
+        "w": 264.8108,
+        "x": 735.5855,
+        "y": 717.9314
+      },
+      "bbox_normalized": {
+        "h": 0.0210521,
+        "w": 0.2163487,
+        "x": 0.6009685,
+        "y": 0.4532395
+      },
+      "sensitive": false,
+      "note": null
+    },
+    {
+      "field_id": "5fe040bc-8d36-46b1-9a32-17c307c7de01",
+      "position": 43,
+      "source_name": "EmergencyContact2Phone",
+      "label": "EmergencyContact2Phone",
+      "bbox_px": {
+        "h": 28.4426,
+        "w": 268.7339,
+        "x": 734.6047,
+        "y": 750.2972
+      },
+      "bbox_normalized": {
+        "h": 0.0179562,
+        "w": 0.2195538,
+        "x": 0.6001672,
+        "y": 0.4736725
+      },
+      "sensitive": false,
+      "note": null
+    },
+    {
+      "field_id": "636ab02f-5491-4261-b3e2-cf88fed97945",
+      "position": 44,
+      "source_name": "BankName",
+      "label": "Checking bank",
+      "bbox_px": {
+        "h": 25.5003,
+        "w": 279.5225,
+        "x": 365.8312,
+        "y": 859.1639
+      },
+      "bbox_normalized": {
+        "h": 0.0160987,
+        "w": 0.2283681,
+        "x": 0.2988817,
+        "y": 0.5424015
+      },
+      "sensitive": false,
+      "note": "Label adjusted by visual inspection; original annotation retained."
+    },
+    {
+      "field_id": "2d5527e4-50bb-4cd5-af59-b9c8e0525d5d",
+      "position": 45,
+      "source_name": "FNBCheckingAccountNumber",
+      "label": "FNBCheckingAccountNumber",
+      "bbox_px": {
+        "h": 25.5003,
+        "w": 358.9657,
+        "x": 645.3537,
+        "y": 858.1831
+      },
+      "bbox_normalized": {
+        "h": 0.0160987,
+        "w": 0.2932726,
+        "x": 0.5272498,
+        "y": 0.5417823
+      },
+      "sensitive": true,
+      "note": null
+    },
+    {
+      "field_id": "07dd612f-ac21-4f4a-8342-6c2b666cc64a",
+      "position": 46,
+      "source_name": "BankName",
+      "label": "Savings bank",
+      "bbox_px": {
+        "h": 26.4811,
+        "w": 275.5994,
+        "x": 368.7735,
+        "y": 882.7026
+      },
+      "bbox_normalized": {
+        "h": 0.0167179,
+        "w": 0.2251629,
+        "x": 0.3012855,
+        "y": 0.5572617
+      },
+      "sensitive": false,
+      "note": "Label adjusted by visual inspection; original annotation retained."
+    },
+    {
+      "field_id": "25659e27-6f97-4b4c-a575-7f0380bf118b",
+      "position": 47,
+      "source_name": "SavingsAccountNumber",
+      "label": "SavingsAccountNumber",
+      "bbox_px": {
+        "h": 28.4426,
+        "w": 361.9081,
+        "x": 644.3729,
+        "y": 882.7026
+      },
+      "bbox_normalized": {
+        "h": 0.0179562,
+        "w": 0.2956766,
+        "x": 0.5264484,
+        "y": 0.5572617
+      },
+      "sensitive": true,
+      "note": null
+    },
+    {
+      "field_id": "e4008f04-67bb-4d72-8c2b-cdb93f472aaf",
+      "position": 48,
+      "source_name": "Signature",
+      "label": "Signature",
+      "bbox_px": {
+        "h": 72.4783,
+        "w": 392.1772,
+        "x": 83.3997,
+        "y": 1309.5741
+      },
+      "bbox_normalized": {
+        "h": 0.0457565,
+        "w": 0.3204062,
+        "x": 0.068137,
+        "y": 0.8267513
+      },
+      "sensitive": true,
+      "note": null
+    },
+    {
+      "field_id": "01da7d0b-82f2-4822-bdd0-252865ed3d17",
+      "position": 49,
+      "source_name": "TodaysDate",
+      "label": "TodaysDate",
+      "bbox_px": {
+        "h": 75.4569,
+        "w": 233.3206,
+        "x": 661.2406,
+        "y": 1308.5813
+      },
+      "bbox_normalized": {
+        "h": 0.0476369,
+        "w": 0.1906214,
+        "x": 0.5402292,
+        "y": 0.8261246
+      },
+      "sensitive": false,
+      "note": null
+    }
+  ],
+  "starter_groups": [
+    {
+      "group_id": "vehicle_condition",
+      "field_ids": [
+        "e9463914-35c6-45a8-b565-56c043b280cd",
+        "012d5cbe-b05d-4ed1-b025-b4d7031e3f4d"
+      ],
+      "source_names": [
+        "VehicleLoanCondition_Used",
+        "VehicleLoanCondition_New"
+      ],
+      "question_ru": "Новый или подержанный автомобиль?",
+      "value_type": "enum",
+      "allowed_values": [
+        "new",
+        "used"
+      ]
+    },
+    {
+      "group_id": "loan_amount",
+      "field_ids": [
+        "13c7d57d-6483-4f53-af7f-89d6398d62b8"
+      ],
+      "source_names": [
+        "AutoAmountRequested"
+      ],
+      "question_ru": "Какую сумму кредита в долларах хотите запрашивать?",
+      "value_type": "positive_usd"
+    },
+    {
+      "group_id": "term_months",
+      "field_ids": [
+        "369f5624-a6a8-40c0-96e0-31bceffdb025",
+        "f8151d61-d36f-47bc-88e5-5c8a6891a3c0",
+        "d5399875-e50c-46b7-b2a3-e1bb75aa8b53"
+      ],
+      "source_names": [
+        "Term_1year",
+        "Term_2years",
+        "Term_3years"
+      ],
+      "question_ru": "На какой срок: 12, 24 или 36 месяцев?",
+      "value_type": "enum",
+      "allowed_values": [
+        12,
+        24,
+        36
+      ]
+    },
+    {
+      "group_id": "down_payment",
+      "field_ids": [
+        "ebe1b797-6f33-4cb6-8008-b745096d5263"
+      ],
+      "source_names": [
+        "VehicleDownPayment"
+      ],
+      "question_ru": "Какой первоначальный взнос в долларах?",
+      "value_type": "nonnegative_usd"
+    },
+    {
+      "group_id": "full_name",
+      "field_ids": [
+        "c672643e-db88-462c-a3e2-1d522a418e49",
+        "194ebf75-a372-4f09-bf37-7f801e33a7a7"
+      ],
+      "source_names": [
+        "FirstName",
+        "LastName"
+      ],
+      "question_ru": "Назовите имя и фамилию.",
+      "value_type": "string"
+    },
+    {
+      "group_id": "birth_date",
+      "field_ids": [
+        "8616f1fa-a649-4693-8b61-c77a48a2ae4d"
+      ],
+      "source_names": [
+        "FullBirthDate"
+      ],
+      "question_ru": "Укажите дату рождения.",
+      "value_type": "date_iso"
+    },
+    {
+      "group_id": "cosigner_available",
+      "field_ids": [
+        "290fc96c-c56e-4fd2-ac0f-8cf6cf03bf46",
+        "c38b6a94-c94d-4d35-b5b1-b16a901a1d55"
+      ],
+      "source_names": [
+        "ApplyingWithJointCredit",
+        "ApplyingWithJointCredit_No"
+      ],
+      "question_ru": "Есть ли доступный поручитель?",
+      "value_type": "boolean"
+    }
+  ],
+  "fixed_product_marks": [],
+  "schema_version": "checkpoint2-v1",
+  "note": "Fields are original annotations, not blanket requirements. Starter group order and fixed product marks are educational adaptations. Raw repeated labels retained; use field_id. Only starter_groups are evaluated in checkpoint 2.",
+  "schema_sha256": "277326cd354d8adf4d82309af8954b91db0fbff706a52d0d9d342757c0047ae6"
+}
