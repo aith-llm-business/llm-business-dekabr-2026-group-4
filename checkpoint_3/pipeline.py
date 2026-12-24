@@ -101,6 +101,7 @@ def call_model(step, model, messages, calls, post, sleep, tools=None) -> dict:
         if status == 200 and data.get("choices"):
             choice = data["choices"][0]
             entry["served_model"] = data.get("model")
+            entry["provider"] = data.get("provider")
             entry["finish_reason"] = choice.get("finish_reason")
             entry["content"] = choice["message"].get("content")
             return choice["message"]

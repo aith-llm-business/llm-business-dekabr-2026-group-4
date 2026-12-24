@@ -16,6 +16,7 @@ def main():
     parser.add_argument("model")
     parser.add_argument("--limit", type=int, help="сколько примеров взять из каждого набора")
     parser.add_argument("--out", type=Path, default=ROOT / "results")
+    parser.add_argument("--interval", type=float, default=1.1, help="секунд на один вызов API; при N параллельных прогонах — 1.1 × N")
     args = parser.parse_args()
     key = load_key()
     rows = []
@@ -42,7 +43,7 @@ def main():
             print(json.dumps(result, ensure_ascii=False), file=out, flush=True)
             print(result["case_id"], result["status"], result["route"], result["seconds"], result["cost_usd"], result["error"] or "", flush=True)
             # Лимит Disputa — 60 запросов в минуту. Пауза не входит во время запуска.
-            time.sleep(max(0, 1.1 * result["api_calls"] - (time.monotonic() - start)))
+            time.sleep(max(0, args.interval * result["api_calls"] - (time.monotonic() - start)))
 
 
 if __name__ == "__main__":
