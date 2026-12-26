@@ -1,0 +1,31 @@
+{
+  "usd_rub": 82.3316,
+  "usd_rub_source": "https://www.cbr.ru/scripts/XML_daily.asp?date_req=24/12/2026",
+  "tasks_month": 1000,
+  "fixed_rub_month": 30000,
+  "need_source": "docs/economics.md в PR #1: 1 000 заявок и 30 000 ₽ поддержки в месяц, допущения команды",
+  "open_model": "openai/gpt-oss-20b",
+  "tariffs_checked": "2026-12-24",
+  "tariffs_note": "Запасной расчёт: основная стоимость берётся из ответа Disputa",
+  "tariffs_usd_per_million": {
+    "claude-haiku-5-5": {"input": 0.10, "output": 0.50, "source": "https://platform.claude.com/docs/en/about-claude/pricing"},
+    "gpt-6-luna": {"input": 0.10, "output": 0.50, "source": "https://developers.openai.com/api/docs/pricing"},
+    "amazon/nova-micro-v1": {"input": 0.035, "output": 0.14, "source": "https://openrouter.ai/api/v1/models"},
+    "openai/gpt-oss-20b": {"input": 0.03, "output": 0.13, "source": "https://openrouter.ai/api/v1/models"}
+  },
+  "server": {
+    "purchase_rub": 780092,
+    "lifetime_months": 36,
+    "hosting_rub_month": 17960,
+    "admin_hours_month": 4,
+    "admin_rub_hour": 3000,
+    "load_kw": 0,
+    "electricity_rub_kwh": 0,
+    "external_rub_task": 0,
+    "prefill_tokens_s": 13900,
+    "decode_tokens_s": 1905,
+    "hours_day": 12,
+    "days_month": 30,
+    "peak_factor": 3
+  }
+}
